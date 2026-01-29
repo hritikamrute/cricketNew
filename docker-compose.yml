@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  cricket-app:
+    build: .
+    container_name: cricket_scoreboard
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
